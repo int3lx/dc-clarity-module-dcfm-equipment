@@ -1,0 +1,22 @@
+[
+  {
+    "fmeq_type": "CHILLER",
+    "fmeq_type_name": "Chiller System"
+  },
+  {
+    "fmeq_type": "CRAC",
+    "fmeq_type_name": "CRAC System"
+  },
+  {
+    "fmeq_type": "FIREFIGHTER",
+    "fmeq_type_name": "Fire Fighting System"
+  },
+  {
+    "fmeq_type": "GENSET",
+    "fmeq_type_name": "Genset System"
+  },
+  {
+    "fmeq_type": "UPS",
+    "fmeq_type_name": "UPS System"
+  }
+]

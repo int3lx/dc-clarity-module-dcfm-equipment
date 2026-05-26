@@ -1,0 +1,57 @@
+[
+  {
+    "dc-id": "CBJ6",
+    "dc-name": "DC Cyberjaya 6",
+    "dc-address": "VADS Berhad, 4th Floor, CX2 Computer Exchange, 7118 Jalan Impact, 63000 Cyberjaya, Selangor, Malaysia"
+  },
+  {
+    "dc-id": "IPDC",
+    "dc-name": "DC Iskandar Puteri",
+    "dc-address": "TM Global, 2, Lingkaran, Jalan Teknologi Perintis 1, 79250 Iskandar Puteri, Malaysia"
+  },
+  {
+    "dc-id": "KJDC",
+    "dc-name": "DC Kelana Jaya",
+    "dc-address": "TM Global, Infinity Tower, Jalan SS6/3, SS6, 47301 Petaling Jaya, Malaysia"
+  },
+  {
+    "dc-id": "KVDC",
+    "dc-name": "DC Klang Valley",
+    "dc-address": "TM Global, Lingkaran Teknokrat Barat, 63000 Cyberjaya, Malaysia"
+  },
+  {
+    "dc-id": "SJDC",
+    "dc-name": "DC Seberang Jaya",
+    "dc-address": "TM Node Seberang Jaya, Seberang Jaya, 13700 Perai, Penang"
+  },
+  {
+    "dc-id": "KKEDC",
+    "dc-name": "EF Kota Kinabalu",
+    "dc-address": "KBU TM Kota Kinabalu Exchange, Jln Tunku Abdul Rahman, Karamunsing, 88100 Kota Kinabalu, Sabah"
+  },
+  {
+    "dc-id": "KTEDC",
+    "dc-name": "EF Kuala Terengganu",
+    "dc-address": "TM Hiliran, Jalan Sultan Mohamad, 21100 Kuala Terengganu, Terengganu"
+  },
+  {
+    "dc-id": "KGEDC",
+    "dc-name": "EF Kuching",
+    "dc-address": "TM Sarawak Hub, Jalan Sultan Tengah Petra Jaya 93050, Kuching, Sarawak"
+  },
+  {
+    "dc-id": "SNEDC",
+    "dc-name": "EF Seremban",
+    "dc-address": "Pejabat Telekom Malaysia Negeri Sembilan, 66, Jalan Dato Hamzah, Bandar Seremban, 70000 Seremban, Negeri Sembilan"
+  },
+  {
+    "dc-id": "IPEDC",
+    "dc-name": "EF Tasek",
+    "dc-address": "Ibusawat TM Ipoh Tasek, 29a, Jalan Niaga Simee, Kampung Simee, 31400 Ipoh, Perak"
+  },
+  {
+    "dc-id": "KNEDC",
+    "dc-name": "EF Teruntum",
+    "dc-address": "TM Kuantan, O & M Pahang, Jalan Tanah Putih, Pahang, 25100 Kuantan"
+  }
+]
